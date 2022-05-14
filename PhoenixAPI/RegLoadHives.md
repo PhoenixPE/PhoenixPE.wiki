@@ -35,7 +35,7 @@ It is recommended to use `RegUnloadHives` to unload hives loaded by this command
 
 ## Related
 
-[RegUnloadHives](./RegUnloadHives.md)
+[[RegUnloadHives]]
 
 ## Examples
 

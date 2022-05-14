@@ -29,7 +29,7 @@ None.
 
 ## Related
 
-[BitClear](./BitClear.md), [BitSet](./BitSet.md), [BitToggle](./BitToggle.md)
+[[BitClear]], [[BitSet]], [[BitToggle]]
 
 ## Examples
 

@@ -36,7 +36,7 @@ For more information about using XPath syntax check out this [XPath Tutorial](ht
 
 ## Related
 
-[XMLDelete](./XMLDelete.md), [XMLRename](./XMLRename.md), [XMLUpdate](./XMLUpdate.md)
+[[XMLDelete]], [[XMLRename]], [[XMLUpdate]]
 
 ## Examples
 

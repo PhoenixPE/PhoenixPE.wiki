@@ -26,7 +26,7 @@ If the command fails the build will halt.
 
 ## Related
 
-[DirDeleteEx](./DirDeleteEx.md)
+[[DirDeleteEx]]
 
 ## Examples
 

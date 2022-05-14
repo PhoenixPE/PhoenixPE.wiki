@@ -30,7 +30,7 @@ If unpacking fails the build will halt.
 
 ## Related
 
-[InnoCleanup](./InnoCleanup.md), [Innounp](./Innounp.md), [InnoRename](./InnoRename.md)
+[[InnoCleanup]], [[Innounp]], [[InnoRename]]
 
 ## Examples
 

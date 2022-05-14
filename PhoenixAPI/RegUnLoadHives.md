@@ -46,7 +46,7 @@ None.
 
 ## Related
 
-[RegLoadHives](./RegLoadHives.md)
+[[RegLoadHives]]
 
 ## Examples
 

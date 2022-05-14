@@ -31,7 +31,7 @@ Normally Windows does not allow Pins to target an executable located on removabl
 
 ## Related
 
-[AddShortcut](./AddShortcut.md)
+[[AddShortcut]]
 
 ## Examples
 

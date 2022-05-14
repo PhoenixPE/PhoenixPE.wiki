@@ -30,7 +30,7 @@ For more information about using XPath syntax check out this [XPath Tutorial](ht
 
 ## Related
 
-[XMLAdd](./XMLAdd.md), [XMLDelete](./XMLDelete.md), [XMLUpdate](./XMLUpdate.md)
+[[XMLAdd]], [[XMLDelete]], [[XMLUpdate]]
 
 ## Examples
 

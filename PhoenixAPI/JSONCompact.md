@@ -24,7 +24,7 @@ None.
 
 ## Related
 
-[JSONDelete](./JSONDelete.md), [JSONPretty](./JSONPretty.md), [JSONRead](./JSONRead.md), [JSONWrite](./JSONWrite.md)
+[[JSONDelete]], [[JSONPretty]], [[JSONRead]], [[JSONWrite]]
 
 ## Examples
 

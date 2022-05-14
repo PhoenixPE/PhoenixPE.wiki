@@ -25,7 +25,7 @@ For help with GJSON Path Notation see [Path Syntax Help](https://github.com/tidw
 
 ## Related
 
-[JSONCompact](./JSONCompact.md), [JSONPretty](./JSONPretty.md), [JSONRead](./JSONRead.md), [JSONWrite](./JSONWrite.md)
+[[JSONCompact]], [[JSONPretty]], [[JSONRead]], [[JSONWrite]]
 
 ## Examples
 

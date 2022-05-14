@@ -31,7 +31,7 @@ You can use the InnoCleanup command to bulk remove files that you have not renam
 
 ## Related
 
-[InnoExtract](./InnExtract.md), [Innounp](./Innounp.md), [InnoRename](./InnoRename.md)
+[[InnoExtract]], [[Innounp]], [[InnoRename]]
 
 ## Examples
 

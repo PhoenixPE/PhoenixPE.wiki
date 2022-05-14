@@ -29,7 +29,7 @@ None.
 
 ## Related
 
-[ApplyBitMask](./ApplyBitMask.md), [BitClear](./BitClear.md), [BitSet](./BitSet.md)
+[[ApplyBitMask]], [[BitClear]], [[BitSet]]
 
 ## Examples
 

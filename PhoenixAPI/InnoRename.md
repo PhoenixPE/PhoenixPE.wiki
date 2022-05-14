@@ -32,7 +32,7 @@ You can use the InnoRename command to bulk rename the files with the suffix you 
 
 ## Related
 
-[InnoCleanup](./InnoCleanup.md), [InnoExtract](./InnoExtract.md), [Innounp](./Innounp.md)
+[[InnoCleanup]], [[InnoExtract]], [[Innounp]]
 
 ## Examples
 

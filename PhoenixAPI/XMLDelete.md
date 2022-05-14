@@ -27,7 +27,7 @@ For more information about using XPath syntax check out this [XPath Tutorial](ht
 
 ## Related
 
-[XMLAdd](./XMLAdd.md), [XMLRename](./XMLRename.md), [XMLUpdate](./XMLUpdate.md)
+[[XMLAdd]], [[XMLRename]], [[XMLUpdate]]
 
 ## Examples
 

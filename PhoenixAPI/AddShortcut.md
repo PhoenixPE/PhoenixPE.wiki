@@ -42,7 +42,7 @@ None.
 
 ## Related
 
-[PinShortcut](./PinShortcut.md)
+[[PinShortcut]]
 
 ## Examples
 

@@ -31,7 +31,7 @@ Hint: If you know the file to be extracted isn't localized you can save a some t
 
 ## Related
 
-[RequireFileEx](./RequireFileEx.md)
+[[RequireFileEx]]
 
 ## Examples
 

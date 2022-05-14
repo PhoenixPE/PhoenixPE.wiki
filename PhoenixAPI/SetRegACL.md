@@ -24,7 +24,7 @@ If the command fails the build will halt.
 
 ## Related
 
-[SetFileACL](./SetFileACL.md)
+[[SetFileACL]]
 
 ## Examples
 

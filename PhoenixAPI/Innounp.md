@@ -33,7 +33,7 @@ See the Innounp documentation for more details on innounp.exe arguments.
 
 ## Related
 
-[InnoExtract](./InnoExtract.md)
+[[InnoExtract]]
 
 ## Examples
 

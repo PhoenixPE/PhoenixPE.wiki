@@ -26,7 +26,7 @@ Registry hives Tmp_Install_Drivers, Tmp_Install_System, Tmp_Drivers, Tmp_System 
 
 ## Related
 
-[RegCopyDriver](./RegCopyDriver.md), [RegLoadHives](./RegLoadHives.md), [RegUnLoadHives](./RegUnLoadHives.md)
+[[RegCopyDriver]], [[RegLoadHives]], [[RegUnLoadHives]]
 
 ## Examples
 
