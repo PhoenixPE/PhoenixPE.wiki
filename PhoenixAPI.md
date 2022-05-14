@@ -6,7 +6,7 @@ Click on a Command below for more information.
 
 | Command | Description |
 | --- | --- |
-| RegLoadHives | Mount Source and Build registry hives. |
+| [[RegLoadHives]] | Mount Source and Build registry hives. |
 | RegUnloadHives | UnMount Source and Build registry hives. |
 | RegCopyDriver | Copy the driver entries from the INSTALL.WIM driver database to the target registry driver database. |
 | RequireDriver | Copy the driver support files and driver entries from the INSTALL.WIM driver database to the target registry driver database. |
