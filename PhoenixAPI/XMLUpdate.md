@@ -40,7 +40,7 @@ For more information about using XPath syntax check out this [XPath Tutorial](ht
 
 ## Related
 
-[XMLAdd](./XMLAdd.md), [XMLDelete](./XMLDelete.md), [XMLRename](./XMLRename.md)
+[[XMLAdd]], [[XMLDelete]], [[XMLRename]]
 
 ## Examples
 
