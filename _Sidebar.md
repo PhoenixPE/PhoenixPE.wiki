@@ -1,6 +1,6 @@
 ## Main
 1. [[Home|Home]]
-1. [[How To Build|HowToBuild]]
+1. [[Building PhoenixPE|HowToBuild]]
 1. [[Compatible Sources|CompatibleSources]]
 1. [[FAQ|FAQ]]
 
