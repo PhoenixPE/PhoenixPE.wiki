@@ -1,8 +1,8 @@
-# Compatible Sources
+# Compatible Windows Versions
 
-| Name | OS Build| Status | Notes |
-| --- | --- | --- |
-|Windows 10 version 1507|10240|Stable||
+| Name | OS Build | Status | Notes |
+| --- | --- | --- | --- |
+|Windows 10 version 1507| 10240 | Stable | |
 |Windows 10 version 1511|15086|Stable||
 |Windows 10 version 1607|14393|Stable||
 |Windows 10 version 1703|15063|Stable||
