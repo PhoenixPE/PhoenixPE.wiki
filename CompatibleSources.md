@@ -1,0 +1,18 @@
+# Compatible Sources
+
+| Name | OS Build| Status | Notes |
+| --- | --- | --- |
+|Windows 10 version 1507|10240|Stable||
+|Windows 10 version 1511|15086|Stable||
+|Windows 10 version 1607|14393|Stable||
+|Windows 10 version 1703|15063|Stable||
+|Windows 10 version 1709|16299|Stable||
+|Windows 10 version 1803|17134|Stable||
+|Windows 10 version 1809|17763|Stable||
+|Windows 10 version 1903|18362|Stable||
+|Windows 10 version 1909|18363|Stable||
+|Windows 10 version 2004|19041|Stable|Preferred/Recommended|
+|Windows 10 version 20H2|19042|Unstable|Partial support building from boot.wim.|
+|Windows 10 version 21H1|19043|Unstable|Partial support building from boot.wim.|
+|Windows 10 version 21H2|19044|Unstable|Partial support building from boot.wim.|
+|Windows 11 version 21H2|22000|Unstable|No explorer shell.|
