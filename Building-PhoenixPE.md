@@ -1,5 +1,3 @@
-# Building PhoenixPE
-
 1. Mount or Extract your Win10 ISO to a location of your choice. If you don’t have a Win10 ISO you may use the links on the 'Source Config' script to download the most recent version.
 1. Using the 'Source Config' script, select the location of your source you provided in Step 1.
 1. Select the Source install.wim image. We recommend using the Pro image.
