@@ -6,13 +6,13 @@ Keep in mind that any scripts you run with PEBakery/PhoenixPE will also be execu
 
 ## False Positives
 
-PhoenixePE uses a variety of 3rd party software and includes support for including many 3rd party applications in your build.
+PhoenixePE uses a variety of 3rd party software and includes support for including many 3rd party applications, including system/security applications and password recovery tools in your build.
 
 Some Antivirus/Antimalware software may detect legitimate software as a virus/Trojan/potentially unwanted program (PUP). These detection's are false positives. Do not bother reporting them to PhoenixPE developers unless you have a detailed analysis written and signed by a real-life person working for the antivirus software company or reputable security research organization. **Violations of this rule will result in your issue/post being closed/locked without warning.**
 
 ### What can I do?
 
-You must either choose not to use the software, or if necessary, add an exception for the program in your Anti-virus software. As with anything on the Internet, you should exercise good judgement. Don't use software/programs you are not familiar with or download software from sources you don't trust. 
+If you encounter a False Positive you must either choose not to use the software, or if necessary, add an exception for the program in your Anti-virus software. As with anything on the Internet, you should exercise good judgement. Don't use software/programs you are not familiar with or download software from sources you don't trust.
 
 Wherever possible PhoenixPE will attempt to download software that is known to cause false positives directly from the author's website in order to ensure the authenticity of the software. You are encouraged to verify file hashes of the downloaded files with those published on the author's website.
 
