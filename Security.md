@@ -1,3 +1,9 @@
+## Administrator Privileges
+
+Administrator credentials are required in order to build PhoenixPE. This is because PhoenixPE uses the [PEBakery](https://github.com/pebakery/pebakery) engine and many PE building tasks require elevated privileges for image handling, and file/registry access.
+
+Keep in mind that any scripts you run with PEBakery/PhoenixPE will also be executed as administrator. Use common sense and good judgement and do not download or run scripts from sources you do not trust.
+
 ## False Positives
 
 PhoenixePE uses a variety of 3rd party software and includes support for including many 3rd party applications in your build.
