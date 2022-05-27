@@ -1,6 +1,6 @@
 # JSONCompact
 
-Compact a JSON value.
+Compact/minify a JSON value.
 
 ## Syntax
 
