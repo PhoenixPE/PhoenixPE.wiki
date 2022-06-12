@@ -22,7 +22,7 @@ PhoenixPE on the other hand targets advanced users and developers that what more
 
 = Win11 Support =
 
-== Building from a Win11 source with explorer shell causing blackscreen on boot.
+== Building from a Win11 source with explorer shell causing blackscreen on boot. ==
 
 Due to changes to Explorer.exe with Win11 to support the redesigned start menu and taskbar, the Win11 explorer.exe desktop crashes in WinPE. You can work around this issue by using explorer.exe from a Win10 source or HostOS. Due to Microsoft's EULA we cannot distribute explorer.exe with PhoenixPE, however the Explorer shell script will allow you to provide explorer.exe from either your Win10 Host or another source. If you have made progress getting the Win11 explorer to work in WinPE please post your findings in the development forums.
 
