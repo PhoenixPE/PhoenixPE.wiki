@@ -36,4 +36,4 @@ It's important to remember when testing with VMWare/VirtualBox you need to take 
 
 == My Anti-Virus software says PhoenixPE contains a virus ==
 
-Please refer to [[Security#false-positives|False Positives]].
+Please refer to [[Security#anti-virus-false-positives|Anti-Virus False Positives]].
