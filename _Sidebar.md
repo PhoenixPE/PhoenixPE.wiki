@@ -3,7 +3,7 @@
 1. [[Building PhoenixPE|Building PhoenixPE]]
 1. [[Compatible Sources|Source Compatibility]]
 1. [[Security|Security]]
-1. [[FAQ|FAQ]]
+1. [[Frequently Asked Questions (FAQ)|FAQ]]
 
 ## Developers
 1. [[PhoenixAPI Commands|PhoenixAPI]]
