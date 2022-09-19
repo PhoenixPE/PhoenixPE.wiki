@@ -22,7 +22,7 @@ PhoenixPE on the other hand targets basic/advanced users as well as developers l
 
 '''TL;DR: No. It's an alternative. The developers of both projects are part of a vibrate community that works together and shares their knowledge and experience. Use the one that best meets your needs. You can't go wrong.'''
 
-== Why don't you just use PortableApps.com instead of developing your own App Scripts? ==
+== Why don't you just use PortableApps.com for App Scripts? ==
 
 There are a few issues to be taken into account with with pre-packaged applications like those provided by PortableApps.com, SFX Constructor, etc.
 
