@@ -17,4 +17,5 @@ Below is a list of Windows version and their PhoenixPE support status.
 |Windows 10 version 20H2|19042|Unstable|Partial support building from boot.wim.|
 |Windows 10 version 21H1|19043|Unstable|Partial support building from boot.wim.|
 |Windows 10 version 21H2|19044|Unstable|Partial support building from boot.wim.|
-|Windows 11 version 21H2|22000|Experimental|No Win11 explorer shell. Use WinXShell or enable TweakBox to include explorer.exe from a Win10 host.|
+|Windows 11 version 21H2|22000|Experimental|No Win11 explorer shell. Use WinXShell or options include explorer.exe from a Win10 host.|
+|Windows 11 version 22H2|22000|Stable|Sound only works under Administrator.|
