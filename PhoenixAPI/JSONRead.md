@@ -5,7 +5,7 @@ Read a JSON value.
 ## Syntax
 
 ```pebakery
-JSONRead,<JSONFile>,<Path>
+JSONRead,<JSONFile>,<Path>[,NOERR]
 ```
 
 ### Arguments
@@ -14,6 +14,7 @@ JSONRead,<JSONFile>,<Path>
 | --- | --- |
 | JSONFile | Full path to the JSON filed to read. |
 | Path | GJSON Path notation used to locate the value to read. |
+| NOERR | (Optional) Don't Halt on errors. (Use if you intend to handle errors yourself).
 
 ## Return Codes
 
