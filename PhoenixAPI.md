@@ -23,6 +23,7 @@ Click on a Command below for more information.
 | [[FileDeleteEx]] | Delete a file if it exists. |
 | [[FileSearch]] | Search for a file and return it's full path if it exists. If the file cannot be found an empty string is returned. |
 | [[GetBinaryResource]] | Extract a binary resource from an executable file. |
+| [[GetStringResource]] | Extract a string resource from an executable file. |
 | [[InnoCleanup]] | Cleanup extracted Inno Setup files. |
 | [[InnoExtract]] | Extract files from an Inno Setup installer. |
 | [[InnoRename]] | Rename extracted Inno Setup files. |

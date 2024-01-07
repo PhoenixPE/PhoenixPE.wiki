@@ -13,8 +13,8 @@ GetBinaryResource,<Source>,<ResourceType>,<ResourceID>,<OutputPath>[,NOERR]
 | Argument | Description |
 | --- | --- |
 | Source | The full path to the source file (.exe, .dll, .mui, .mun, .sys, etc.). |
-| ResourceType | Can be a named resource type eg. RT_RCDATA or an ordinal number prefixed with # eg. #100 |
-| ResourceID | ID of the resource to extract. eg. NTDRIVER, RC_DATA, or #1000 |
+| ResourceType | Can be a named resource type eg. RT_RCDATA or an ordinal number prefixed with `#` eg. `#100` |
+| ResourceID | ID of the resource to extract. eg. `NTDRIVER`, `RC_DATA`, or `#1000` |
 | OutputPath | The full path where the resource will be saved. |
 | NOERR | (Optional) Do not Halt on error, just return the exit code passed by GetBinaryResource.exe |
 
@@ -41,6 +41,6 @@ GetBinaryResource,<Source>,<ResourceType>,<ResourceID>,<OutputPath>[,NOERR]
 
 ```pebakery
 
-GetBinaryResource,"#$q%TargetPrograms%\%ProgramFolder%\%ProgramExe%#$q BINRES RCDBGSYS #$q%TargetSystem32%\drivers\Dbgv.sys#$q"
+GetBinaryResource,"%TargetPrograms%\%ProgramFolder%\%ProgramExe","BINRES","RCDBGSYS","%TargetSystem32%\drivers\Dbgv.sys"
 
 ```
