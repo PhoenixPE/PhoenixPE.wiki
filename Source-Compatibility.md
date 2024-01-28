@@ -21,4 +21,4 @@ Below is a list of Windows version and their PhoenixPE support status.
 |Windows 11 version 22H2|22621.382|Stable||
 |Windows 11 version 22H2|22621.1702|Stable||
 |Windows 11 version 23H2v1|22621.2428|Stable||
-|Windows 11 version 23H2v2|22621.2861|Experimental|Limited testing. Explorer shell working. Explorer can crash on Show Desktop (Win+D).|
+|Windows 11 version 23H2v2|22621.2861|Experimental|Limited testing. Explorer shell working. Explorer can crash on Show Desktop (Win+D). Pin to taskbar not working.|
