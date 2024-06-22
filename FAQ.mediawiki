@@ -78,7 +78,7 @@ Open the script in Notepad++ or your favorite code editor and modify the '''Prog
 
 Keep in mind that depending on the software, other script modifications may also need to be made. If in doubt ask for help in the forums.
 
-You can also check the master branch on github to see if the script has already been updated but has not yet made it into a release package.
+You can also check the master branch on github to see if the script has already been updated but has not yet made it into a release package. Scripts in the master branch are considered stable and ready for general use.
 
 = Win11 Support =
 
