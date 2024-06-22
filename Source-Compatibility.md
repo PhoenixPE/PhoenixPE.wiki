@@ -4,7 +4,7 @@ Below is a list of Windows version and their PhoenixPE support status.
 
 | Name | OS Build | Status | Notes |
 | --- | --- | --- | --- |
-|Windows 10 version 1507| 10240 || |
+|Windows 10 version 1507|10240||EOL|
 |Windows 10 version 1511|15086||EOL|
 |Windows 10 version 1607|14393||EOL|
 |Windows 10 version 1703|15063||EOL|
@@ -21,5 +21,5 @@ Below is a list of Windows version and their PhoenixPE support status.
 |Windows 11 version 21H2|22000|Experimental|No Win11 explorer shell. Use WinXShell or options include explorer.exe from a Win10 host.|
 |Windows 11 version 22H2|22621.382|Stable||
 |Windows 11 version 22H2|22621.1702|Stable||
-|Windows 11 version 23H2v1|22621.2428|Stable|**Preferred/Recommended**|
-|Windows 11 version 23H2v2|22621.2861|Experimental|Limited testing. Explorer shell working. Explorer can crash on Show Desktop (Win+D). Pin to taskbar not working. Sound not working.|
+|Windows 11 version 23H2v1|22631.2428|Stable|**Preferred/Recommended**|
+|Windows 11 version 23H2v2|22631.2861|Experimental|Limited testing. Explorer shell working. Explorer can crash on Show Desktop (Win+D). Pin to taskbar not working.|
