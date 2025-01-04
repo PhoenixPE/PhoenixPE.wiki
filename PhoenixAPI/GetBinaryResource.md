@@ -39,8 +39,20 @@ GetBinaryResource,<Source>,<ResourceType>,<ResourceID>,<OutputPath>[,NOERR]
 
 ### Example 1
 
+Extract a resource by ID.
+
 ```pebakery
 
 GetBinaryResource,"%TargetPrograms%\%ProgramFolder%\%ProgramExe","BINRES","RCDBGSYS","%TargetSystem32%\drivers\Dbgv.sys"
+
+```
+
+Extract a resource by ordinal.
+
+### Example 2
+
+```pebakery
+
+GetBinaryResource,"%ProjectTemp%\%ProgramFolder%\Files.exe","DAT","#135","%PEPrograms%\%ProgramFolder%\Agent.exe"
 
 ```
