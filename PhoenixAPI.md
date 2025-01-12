@@ -13,12 +13,14 @@ Click on a Command below for more information.
 | [[AddStartupConfig]] | Add a free-form line of code to the startup config. |
 | [[ApplyBitMask]] | Apply a bitmask to a hex value in a binary string. |
 | [[Associate]] | Associate a file extension with a program. |
+| [[Binmay]] | Binary Search and Replace Tool. |
 | [[BitClear]] | Clear a specific bit in a binary string. |
 | [[BitSet]] | Set a specific bit in a binary string. |
 | [[BitToggle]] | Set/Clear a specific bit in a binary string. |
 | [[ConvertImage]] | Convert an image to the specified format. |
 | [[DirDeleteEx]] | Delete a directory if it exists. |
 | [[DISM]] | Execute DISM with the provided arguments. |
+| [[DriveGetType]] | Get the drive type (Fixed/Removable,etc). |
 | [[FileCopyEx]] | Copy a single file and it's .mui's (if they exist) from a specified directory. |
 | [[FileDeleteEx]] | Delete a file if it exists. |
 | [[FileSearch]] | Search for a file and return it's full path if it exists. |
