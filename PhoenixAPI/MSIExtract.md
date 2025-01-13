@@ -10,8 +10,6 @@ MSIExtract,<SetupFile>,<DestDir>
 
 ### Arguments
 
-Optional arguments may be specified in any order.
-
 | Argument | Description |
 | --- | --- |
 | SetupFile | The .msi file to unpack. |
