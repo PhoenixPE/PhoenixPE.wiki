@@ -62,7 +62,7 @@ Since PEBakery and PhoenixPE are fully portable, it is also possible to place th
 
 As a last resort, you can also download an applications installer manually and place it in the correct cache folder. Be advised that you must know exactly which path and file name that the script will be looking for, so this is best left for expert users who fully understand how each script operates.
 
-== There is a new version of program '''''xyz.exe''''' available. Can I update the script myself? ==
+== There is a new version of program xyz.exe available. Can I update the script myself? ==
 
 Sure. '''Most''' scripts can be easily updated if you know the program's version number and the download links have not changed.
 
@@ -82,7 +82,7 @@ Keep in mind that depending on the software, the process may be different, and/o
 
 You can also check the master branch on github to see if the script has already been updated but has not yet made it into a release package. Scripts in the master branch are considered stable and ready for general use.
 
-== What is '''Run from RAM''' and when should I use it? ==
+== What is Run from RAM and when should I use it? ==
 
 Many scripts you encounter when configuring and building PhoenixPE will have a '''Run from RAM''' checkbox on the script interface. Enabling the option changes where the program will be installed in PhoenixPE.
 
