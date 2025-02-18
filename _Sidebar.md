@@ -5,6 +5,9 @@
 1. [[Security|Security]]
 1. [[Frequently Asked Questions (FAQ)|FAQ]]
 
+## Power Users
+1. [Pre-Shell Config](https://./PowerUsers/PreShellConfig.md)
+
 ## Developers
 1. [[PhoenixAPI Commands|PhoenixAPI]]
 1. [[Project Variables|ProjectVars]]
