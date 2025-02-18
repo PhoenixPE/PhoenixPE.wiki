@@ -6,7 +6,7 @@
 1. [[Frequently Asked Questions (FAQ)|FAQ]]
 
 ## Power Users
-1. [Pre-Shell Config](./PowerUsers/PreShellConfig.md)
+1. [[Pre-Shell Config|PreShellConfig]]
 
 ## Developers
 1. [[PhoenixAPI Commands|PhoenixAPI]]
