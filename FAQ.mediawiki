@@ -146,7 +146,6 @@ Rufus detected that the ISO you have selected contains a UEFI bootloader that ha
 – If you obtained it from a trusted source, you should try to locate a more up to date version, that will not produce this warning.
 </code>
 
-
 The message is not an error, but a warning from Rufus that pretty much all Microsoft Windows UEFI bootloaders prior to May 2023 are subject to the <a href="https://arstechnica.com/information-technology/2023/03/unkillable-uefi-malware-bypassing-secure-boot-enabled-by-unpatchable-windows-flaw/">Black Lotus Secure Boot vulnerability</a> and, as result, are in the process of being revoked by Microsoft.
 
 Since Microsoft is not rebuilding the old ISO's with new boot-loaders this is expected behavior, and basically, your stuck with seeing the warning in Rufus as long as you use an older ISO with the vulnerable bootloader. 
