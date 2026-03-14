@@ -1,8 +1,13 @@
 # DirDeleteEx
 
-Delete a directory if it exists.
+Deletes a specific directory. If the directory does not exist, the script continues without error.
 
-If the DirDelete commands fails, for example if a file or folder is open in another application or Explorer then give the user a meaningful error message and a chance to correct the problem.
+If the command fails (e.g., the directory contains files that are locked by another app), a dialog prompts the user:
+
+|Choice| Result |
+| --- | --- |
+| Yes | Retries the deletion. |
+| No | Halts the build. |
 
 ## Syntax
 
