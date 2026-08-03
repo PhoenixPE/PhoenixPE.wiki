@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 ## Table of Contents
-- General
+General
 - [Can I use Winbuilder to build PhoenixPE?](#can-i-use-winbuilder-to-build-phoenixpe)
 - [Is PhoenixPE a clone/fork of Win10PE_SE/Win10XPE/etc.?](#is-phoenixpe-a-clonefork-of-win10pe_sewin10xpeetc)
 - [Building PhoenixPE seems complicated. Why shouldn't I just use a pre-built ISO like Hiren's/Gandolf's/Medicat/Sergei/etc?](#building-phoenixpe-seems-complicated-why-shouldnt-i-just-use-a-pre-built-iso-like-bobomb--hirens--gandalfs--medicat--sergei--etc)
@@ -11,9 +11,9 @@
 - [What if I have slow internet or poor reliability?](#what-if-i-have-slow-internet-or-poor-reliability)
 - [There is a new version of program xyz.exe available. Can I update the script myself?](#there-is-a-new-version-of-program-xyzexe-available-can-i-update-the-script-myself)
 - [What is Run from RAM and when should I use it?](#what-is-run-from-ram-and-when-should-i-use-it)
-- Win11 Support
+Win11 Support
 - [Building from a Win11 source with explorer shell causes blackscreen on boot.](#building-from-a-win11-source-with-explorer-shell-causes-blackscreen-on-boot)
-- Common Issues
+Common Issues
 - [Bluescreen/Issues testing with VMWare/VirtualBox](#bluescreenissues-testing-with-vmwarevirtualbox)
 - [My Anti-Virus software says PhoenixPE contains a virus](#my-anti-virus-software-says-phoenixpe-contains-a-virus)
 - [SetACL - Error: Could not grant full permission...](#setacl---error-could-not-grant-full-permission)
