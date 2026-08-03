@@ -20,7 +20,9 @@ The PhoenixPE startup process consist of the following stages:
 
 ## PhoenixPE.au3
 
-PhoenixPE.au3 is the loader script that runs on boot and is responsible for the entire PhoenixPE startup process. A skeleton script is placed in the `%TargetDir%\System32` directory during build and this script is dynamically modified throughout the build process using PhoenixAPI script commands such as `AddShortcut`, `AddAutoRun`, `AddStartupConfig`, etc. **The `PhoenixPE.au3` script is not intended to be modified directly** unless you an experienced developer with very specific needs.
+PhoenixPE.au3 is the loader script that runs on boot and is responsible for the entire PhoenixPE startup process. A skeleton script is placed in the `%TargetDir%\System32` directory during build and this script is dynamically modified throughout the build process using PhoenixAPI script commands such as `AddShortcut`, `AddAutoRun`, `AddStartupConfig`, etc. **The `PhoenixPE.au3` script is not intended to be modified directly** and should only be attempted by an experienced developer with very specific needs.
+
+It's also possible to customize the tray menu by supplying your own PhoenixPE.Tray.au3 file.
 
 ##  User Scripts
 

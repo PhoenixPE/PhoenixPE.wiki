@@ -30,11 +30,6 @@ Click on a Command below for more information.
 | [[InnoExtract]] | Extract files from an Inno Setup installer. |
 | [[InnoRename]] | Rename extracted Inno Setup files. |
 | [[Innounp]] | Execute Innounp (Inno Setup Unpacker) with the provided arguments. |
-| [[JSONCompact]] | Compact/minify a JSON value. |
-| [[JSONDelete]] | Delete a JSON value. |
-| [[JSONPretty]] | Format and indent the JSON file for easy human reading. |
-| [[JSONRead]] | Read a JSON value. |
-| [[JSONWrite]] | Set/Modify an JSON value. |
 | [[MSIExtract]] | Extract files from an .msi installer. |
 | [[PinShortcut]] | Pin a shortcut to the taskbar or start menu. |
 | [[RegCopyDriver]] | Copy the driver entries from the INSTALL.WIM driver database to the target registry driver database. |
@@ -48,8 +43,3 @@ Click on a Command below for more information.
 | [[SetRegACL]] | Take ownership and grant full control for "Everyone" on a registry key. |
 | [[WebGetEx]] | Downloads files from the Internet. |
 | [[WixExtract]] | Extract files from an Windows Installer XML Toolset (WiX) installer. |
-| [[XMLAdd]] | Add a new element/text/attribute to an XML file. |
-| [[XMLDelete]] | Delete an XML path/value. |
-| [[XMLRead]] | Read an XML value. |
-| [[XMLRename]] | Rename a value in an XML file. |
-| [[XMLUpdate]] | Update the value of an existing Attribute/Element |
