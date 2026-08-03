@@ -11,8 +11,10 @@ General
 - [What if I have slow internet or poor reliability?](#what-if-i-have-slow-internet-or-poor-reliability)
 - [There is a new version of program xyz.exe available. Can I update the script myself?](#there-is-a-new-version-of-program-xyzexe-available-can-i-update-the-script-myself)
 - [What is Run from RAM and when should I use it?](#what-is-run-from-ram-and-when-should-i-use-it)
+
 Win11 Support
 - [Building from a Win11 source with explorer shell causes blackscreen on boot.](#building-from-a-win11-source-with-explorer-shell-causes-blackscreen-on-boot)
+
 Common Issues
 - [Bluescreen/Issues testing with VMWare/VirtualBox](#bluescreenissues-testing-with-vmwarevirtualbox)
 - [My Anti-Virus software says PhoenixPE contains a virus](#my-anti-virus-software-says-phoenixpe-contains-a-virus)
