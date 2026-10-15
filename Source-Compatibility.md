@@ -25,3 +25,4 @@ Below is a list of Windows version and their PhoenixPE support status.
 |Windows 11 version 23H2v2|22631.2861|Experimental|[See Issue Tracker](https://github.com/PhoenixPE/PhoenixPE/issues/149)|
 |Windows 11 version 24H2|26100.1742|Experimental| [See Issue Tracker](https://github.com/PhoenixPE/PhoenixPE/issues/110)|
 |Windows 11 version 25H2|26200.6584|Experimental| [See Issue Tracker](https://github.com/PhoenixPE/PhoenixPE/issues/160)|
+|Windows 11 version 26H2|26300.9457|Experimental| [See Issue Tracker](https://github.com/PhoenixPE/PhoenixPE/issues/165)|
