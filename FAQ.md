@@ -25,13 +25,13 @@ Common Issues
 
 ## Can I use Winbuilder to build PhoenixPE?
 
-No. Winbuilder is no longer developed an contains numerous bugs, some of which are critical. Winbuilder bugs aside PhoenixPE also makes use of PEBakery exclusive features and additional commands that are not present in Winbuilder.
+No. WinBuilder is no longer developed and contains numerous bugs, some of which are critical. Even setting those bugs aside, PhoenixPE uses features and commands that are exclusive to PEBakery and are not available in WinBuilder.
 
 ## Is PhoenixPE a clone/fork of Win10PE_SE/Win10XPE/etc.?
 
 No. It's an alternative. The projects have completely separate origins. 
 
-PhoenixPE development started in 2014 as a Winbuilder project and was originally envisioned as a replacement for the Win10PE_SE project, which had become bloated and hard to maintain. In 2016 PhoenixPE was re-written from the ground up using the new open-source [PEBakery engine](https://github.com/pebakery/PEBakery), providing me with the opportunity and challenge of coding a project from scratch without Winbuilder bug workarounds, hacks, and bloat built up over a decade of Vista/7/8/8.1/10 WinPE evolution. The development of PhoenixPE also assisted greatly in the testing, documentation, and development of the PEBakery engine. 
+PhoenixPE development started in 2014 using the Winbuilder engine and was originally envisioned as a replacement for the Win10PE_SE project, which had become bloated and hard to maintain. In 2016 PhoenixPE was re-written from the ground up using the new open-source [PEBakery engine](https://github.com/pebakery/PEBakery), providing me with the opportunity and challenge of coding a project from scratch without Winbuilder bug workarounds, hacks, and bloat built up over a decade of Vista/7/8/8.1/10 WinPE evolution. The development of PhoenixPE also assisted greatly in the testing, documentation, and development of the PEBakery engine. 
 
 Win10XPE was released as a Winbuilder project several years later in March of 2018, shortly after Misty released ChrisPE as a PEBakery proof-of-concept project. ChrisPE was named as both a play on PEBakery (crispy...PEBakery...get it? ha. ha.) and as a tribute to longtime developer ChrisR after he announced his retirement from maintaining the Win10PE_SE project.
 
